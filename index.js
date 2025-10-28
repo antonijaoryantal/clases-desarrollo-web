@@ -18,7 +18,8 @@ app.use(express.json());
 // app.options('*', cors());
 
 const RutaProducto = require('./routes/ProductRoute')
-
+const RutaUsuario = require('./routes/UserRoute')
+app.use('/api/usuario', RutaUsuario)
 app.use('/api/producto', RutaProducto)
 
 app.listen(process.env.PORT,() =>{
